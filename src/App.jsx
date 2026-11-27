@@ -31,7 +31,18 @@ const STATIONS = [
     farePerTicket: 30,
     landmark: 'ISBT Bus Stand',
     iconType: 'bus',
-    aliases: ['kashmere gate', 'kashmiri gate', 'kasmiri gate', 'kashmere', 'isbt', 'kashmiri'],
+    aliases: [
+      'kashmere gate',
+      'kashmiri gate',
+      'kasmiri gate',
+      'kashmere',
+      'isbt',
+      'kashmiri',
+      'कश्मीरी गेट',
+      'कश्मीरी',
+      'कश्मीरे गेट',
+      'आईएसबीटी',
+    ],
   },
   {
     id: 'rajiv-chowk',
@@ -42,7 +53,17 @@ const STATIONS = [
     farePerTicket: 40,
     landmark: 'Connaught Place',
     iconType: 'landmark',
-    aliases: ['rajiv chowk', 'rajeev chowk', 'rajeev chauk', 'rajiv chauk', 'cp', 'connaught place'],
+    aliases: [
+      'rajiv chowk',
+      'rajeev chowk',
+      'rajeev chauk',
+      'rajiv chauk',
+      'cp',
+      'connaught place',
+      'राजीव चौक',
+      'राजीव चोक',
+      'कनॉट प्लेस',
+    ],
   },
   {
     id: 'aiims',
@@ -53,7 +74,14 @@ const STATIONS = [
     farePerTicket: 40,
     landmark: 'AIIMS Hospital',
     iconType: 'hospital',
-    aliases: ['aiims', 'ems', 'aims', 'hospital'],
+    aliases: [
+      'aiims',
+      'ems',
+      'aims',
+      'hospital',
+      'एम्स',
+      'अस्पताल',
+    ],
   },
   {
     id: 'new-delhi',
@@ -64,7 +92,15 @@ const STATIONS = [
     farePerTicket: 35,
     landmark: 'Railway Station',
     iconType: 'train',
-    aliases: ['new delhi', 'railway station', 'ndls', 'delhi station', 'nai dilli'],
+    aliases: [
+      'new delhi',
+      'railway station',
+      'ndls',
+      'delhi station',
+      'nai dilli',
+      'नई दिल्ली',
+      'रेलवे स्टेशन',
+    ],
   },
   {
     id: 'noida-sec-18',
@@ -75,7 +111,16 @@ const STATIONS = [
     farePerTicket: 50,
     landmark: 'Atta Market',
     iconType: 'market',
-    aliases: ['noida sector 18', 'sector 18', 'sec 18', 'atta market', 'noida 18'],
+    aliases: [
+      'noida sector 18',
+      'sector 18',
+      'sec 18',
+      'atta market',
+      'noida 18',
+      'नोएडा सेक्टर 18',
+      'सेक्टर 18',
+      'अट्टा मार्केट',
+    ],
   },
   {
     id: 'noida-city-centre',
@@ -86,7 +131,15 @@ const STATIONS = [
     farePerTicket: 50,
     landmark: 'City Centre Mall',
     iconType: 'mall',
-    aliases: ['noida city centre', 'noida city center', 'city centre', 'city center', 'ncc'],
+    aliases: [
+      'noida city centre',
+      'noida city center',
+      'city centre',
+      'city center',
+      'ncc',
+      'नोएडा सिटी सेंटर',
+      'सिटी सेंटर',
+    ],
   },
   {
     id: 'botanical-garden',
@@ -97,7 +150,13 @@ const STATIONS = [
     farePerTicket: 50,
     landmark: 'Garden Interchange',
     iconType: 'landmark',
-    aliases: ['botanical garden', 'botanical', 'garden'],
+    aliases: [
+      'botanical garden',
+      'botanical',
+      'garden',
+      'बोटैनिकल गार्डन',
+      'गार्डन',
+    ],
   },
   {
     id: 'hauz-khas',
@@ -108,7 +167,14 @@ const STATIONS = [
     farePerTicket: 40,
     landmark: 'IIT / Deer Park',
     iconType: 'college',
-    aliases: ['hauz khas', 'haus khas', 'hauz khaz', 'iit'],
+    aliases: [
+      'hauz khas',
+      'haus khas',
+      'hauz khaz',
+      'iit',
+      'हौज़ खास',
+      'हौज खास',
+    ],
   },
   {
     id: 'chandni-chowk',
@@ -119,7 +185,15 @@ const STATIONS = [
     farePerTicket: 30,
     landmark: 'Old Delhi Market',
     iconType: 'market',
-    aliases: ['chandni chowk', 'chandni chauk', 'purani dilli', 'old delhi'],
+    aliases: [
+      'chandni chowk',
+      'chandni chauk',
+      'purani dilli',
+      'old delhi',
+      'चांदनी चौक',
+      'चांदनी चोक',
+      'पुरानी दिल्ली',
+    ],
   },
   {
     id: 'central-secretariat',
@@ -130,7 +204,14 @@ const STATIONS = [
     farePerTicket: 40,
     landmark: 'Government Offices',
     iconType: 'office',
-    aliases: ['central secretariat', 'secretariat', 'sachivalaya', 'central'],
+    aliases: [
+      'central secretariat',
+      'secretariat',
+      'sachivalaya',
+      'central',
+      'केंद्रीय सचिवालय',
+      'सचिवालय',
+    ],
   },
   {
     id: 'kirti-nagar',
@@ -141,7 +222,12 @@ const STATIONS = [
     farePerTicket: 35,
     landmark: 'Furniture Market',
     iconType: 'market',
-    aliases: ['kirti nagar', 'kirti', 'furniture'],
+    aliases: [
+      'kirti nagar',
+      'kirti',
+      'furniture',
+      'कीर्ति नगर',
+    ],
   },
   {
     id: 'meerut-south',
@@ -152,7 +238,14 @@ const STATIONS = [
     farePerTicket: 60,
     landmark: 'South Expressway Link',
     iconType: 'train',
-    aliases: ['meerut south', 'merut south', 'meerut', 'merut'],
+    aliases: [
+      'meerut south',
+      'merut south',
+      'meerut',
+      'merut',
+      'मेरठ साउथ',
+      'मेरठ',
+    ],
   },
 ];
 
@@ -165,6 +258,20 @@ const NUMBER_WORDS = {
   '4': 4, 'four': 4, 'for': 4, 'char': 4, 'chaar': 4,
   '5': 5, 'five': 5, 'paanch': 5, 'panch': 5,
 };
+
+const HINDI_NUMBER_WORDS = [
+  { word: 'एक', val: 1 },
+  { word: '१', val: 1 },
+  { word: 'दो', val: 2 },
+  { word: '२', val: 2 },
+  { word: 'तीन', val: 3 },
+  { word: '३', val: 3 },
+  { word: 'चार', val: 4 },
+  { word: '४', val: 4 },
+  { word: 'पांच', val: 5 },
+  { word: 'पाँच', val: 5 },
+  { word: '५', val: 5 },
+];
 
 function StationIcon({ type, className = 'w-10 h-10' }) {
   switch (type) {
@@ -195,6 +302,11 @@ function extractCount(text) {
     const regex = new RegExp(`\\b${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
     if (regex.test(clean)) return val;
   }
+
+  for (const item of HINDI_NUMBER_WORDS) {
+    if (clean.includes(item.word)) return item.val;
+  }
+
   return null;
 }
 
@@ -202,7 +314,14 @@ function matchStationInput(rawText) {
   const clean = rawText.toLowerCase().trim();
   if (!clean) return { type: 'none' };
 
-  if (clean.includes('noida') && !clean.includes('18') && !clean.includes('city')) {
+  const hasNoida = clean.includes('noida') || clean.includes('नोएडा');
+  const hasSpecificNoida =
+    clean.includes('18') ||
+    clean.includes('१८') ||
+    clean.includes('city') ||
+    clean.includes('सिटी');
+
+  if (hasNoida && !hasSpecificNoida) {
     const options = STATIONS.filter(
       (s) => s.id === 'noida-sec-18' || s.id === 'noida-city-centre'
     );
@@ -211,7 +330,7 @@ function matchStationInput(rawText) {
 
   for (const station of STATIONS) {
     for (const alias of station.aliases) {
-      if (clean.includes(alias)) {
+      if (clean.includes(alias.toLowerCase())) {
         return { type: 'exact', station };
       }
     }
@@ -304,14 +423,22 @@ export default function App() {
     const lower = text.toLowerCase();
 
     if (step === 'confirm') {
-      if (/\b(haan|han|yes|ya|sahi|ok|okay|theek|thik)\b/i.test(lower)) {
+      if (
+        /\b(haan|han|yes|ya|sahi|ok|okay|theek|thik)\b/i.test(lower) ||
+        lower.includes('हां') ||
+        lower.includes('हाँ')
+      ) {
         setFailureCount(0);
         setShowIconFallback(false);
         setStep('payment');
         speak('Cash daalein ya QR scan karein.');
         return;
       }
-      if (/\b(naa|na|nahi|no|galat|cancel)\b/i.test(lower)) {
+      if (
+        /\b(nahi|naa|na|no|galat|cancel)\b/i.test(lower) ||
+        lower.includes('नहीं') ||
+        lower.includes('ना')
+      ) {
         setFailureCount(0);
         setStep('destination');
         speak('Theek hai, naya station bolein.');
@@ -320,7 +447,11 @@ export default function App() {
     }
 
     if (step === 'ambiguous' && ambiguousOptions.length > 0) {
-      if (/\b(1|one|ek|pehla|first)\b/i.test(lower)) {
+      if (
+        /\b(1|one|ek|pehla|first)\b/i.test(lower) ||
+        lower.includes('एक') ||
+        lower.includes('१')
+      ) {
         const chosen = ambiguousOptions[0];
         setAmbiguousOptions([]);
         setSelectedStation(chosen);
@@ -330,7 +461,12 @@ export default function App() {
         speak(`${chosen.name}, ${chosen.line}. Kitni tickets chahiye?`);
         return;
       }
-      if (/\b(2|two|do|doosra|second)\b/i.test(lower) && ambiguousOptions[1]) {
+      if (
+        (/\b(2|two|do|doosra|second)\b/i.test(lower) ||
+          lower.includes('दो') ||
+          lower.includes('२')) &&
+        ambiguousOptions[1]
+      ) {
         const chosen = ambiguousOptions[1];
         setAmbiguousOptions([]);
         setSelectedStation(chosen);
@@ -350,7 +486,7 @@ export default function App() {
         setFailureCount(0);
         setShowIconFallback(false);
         setStep('confirm');
-        speak(`${count} tickets, ${totalFare} rupaye. Sahi hai? Haan ya Naa bolein.`);
+        speak(`${count} tickets, ${totalFare} rupaye. Sahi hai? Haan ya Nahi bolein.`);
         return;
       }
     }
@@ -368,7 +504,7 @@ export default function App() {
         const totalFare = extractedNum * st.farePerTicket;
         setTicketCount(extractedNum);
         setStep('confirm');
-        speak(`${extractedNum} tickets, ${totalFare} rupaye. Sahi hai? Haan ya Naa bolein.`);
+        speak(`${extractedNum} tickets, ${totalFare} rupaye. Sahi hai? Haan ya Nahi bolein.`);
       } else {
         setStep('count');
         speak(`${st.name}, ${st.line}. Kitni tickets chahiye?`);
@@ -416,13 +552,8 @@ export default function App() {
       setIsListening(true);
       recognition.onresult = (event) => {
         const transcript = event.results[0][0].transcript;
-        const confidence = event.results[0][0].confidence ?? 0.8;
         setIsListening(false);
-        if (confidence < 0.35) {
-          processUserUtterance(transcript, { forceNoise: true });
-        } else {
-          processUserUtterance(transcript);
-        }
+        processUserUtterance(transcript);
       };
 
       recognition.onerror = () => {
@@ -454,7 +585,7 @@ export default function App() {
     const totalFare = num * selectedStation.farePerTicket;
     setTicketCount(num);
     setStep('confirm');
-    speak(`${num} tickets, ${totalFare} rupaye. Sahi hai? Haan ya Naa bolein.`);
+    speak(`${num} tickets, ${totalFare} rupaye. Sahi hai? Haan ya Nahi bolein.`);
   };
 
   const handleConfirmYes = () => {
@@ -726,19 +857,19 @@ export default function App() {
               <button
                 type="button"
                 onClick={handleConfirmYes}
-                className="bg-green-600 hover:bg-green-500 border-4 border-white text-white rounded-3xl py-7 px-6 flex items-center justify-center gap-4 text-4xl font-black shadow-lg active:scale-95"
+                className="bg-green-600 hover:bg-green-500 border-4 border-white text-white rounded-3xl py-7 px-6 flex items-center justify-center gap-4 text-3xl md:text-4xl font-black shadow-lg active:scale-95"
               >
-                <CheckCircle2 className="w-12 h-12" />
-                <span>HAAN / YES</span>
+                <CheckCircle2 className="w-12 h-12 shrink-0" />
+                <span>HAAN / हाँ / YES</span>
               </button>
 
               <button
                 type="button"
                 onClick={handleConfirmNo}
-                className="bg-red-600 hover:bg-red-500 border-4 border-white text-white rounded-3xl py-7 px-6 flex items-center justify-center gap-4 text-4xl font-black shadow-lg active:scale-95"
+                className="bg-red-600 hover:bg-red-500 border-4 border-white text-white rounded-3xl py-7 px-6 flex items-center justify-center gap-4 text-3xl md:text-4xl font-black shadow-lg active:scale-95"
               >
-                <XCircle className="w-12 h-12" />
-                <span>NAA / NO</span>
+                <XCircle className="w-12 h-12 shrink-0" />
+                <span>NAHI / नहीं / NO</span>
               </button>
             </div>
           </div>
