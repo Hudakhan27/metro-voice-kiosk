@@ -1,0 +1,7 @@
+services:
+  metro-kiosk:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - VITE_APP_MODE=demo
